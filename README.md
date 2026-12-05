@@ -1,103 +1,81 @@
+<img align="left" width="144" src="./icon-comm.png" alt="Breno ilustrado, fazendo um sinal de paz">
 
+### yBreno ☂️
 
+<samp>Im just tryna stay me</samp>
 
-<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 15px; flex-wrap: wrap;">
-  <div>
-  <a href="https://open.spotify.com/user/31kfwghe247f6yf5jqpewdcekn3a">
-    <img src="https://spotify-recently-played-readme.vercel.app/api?user=31kfwghe247f6yf5jqpewdcekn3a&count=1" alt="Spotify recently played" />
-  </a>
-<img align="right" height="350" src="icon-comm.png" />
-  </div>
-
-  </div>
-  <div align="center">
-  <a href="https://www.linkedin.com/in/ybreno/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-
-  <a href="https://www.instagram.com/breno_redusino/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&style=for-the-badge" height="35" alt="instagram logo" />
-  </a>
-
-</div>
-
-
-
-### 
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/yBreno/yBreno/languages-output/languages.svg" height="150" alt="languages graph" /> 
-  
-</div>
-
-###
-<div>
-  
-<br>
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&duration=7000&pause=3000center=true&vCenter=true&width=330&lines=Desenvolvimento+Back-end" />
-</h3>
-<p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="C#" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="40" alt="ASP.NET Core" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" style="margin-right: 6px;" />
+<p>
+  <a href="https://www.linkedin.com/in/ybreno/"><img height="24" alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-3D2B56?style=flat-square&amp;logo=linkedin&amp;logoColor=E8DCFF"></a>
+  <a href="https://www.instagram.com/breno_redusino/"><img height="24" alt="Instagram" src="https://img.shields.io/badge/Instagram-3D2B56?style=flat-square&amp;logo=instagram&amp;logoColor=E8DCFF"></a>
 </p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&duration=7000&pause=3000center=true&vCenter=true&width=345&lines=Desenvolvimento+Front-end" />
-</h3>
-<p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="TailWind" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original-wordmark.svg" height="40" alt="React" style="margin-right: 6px;" />
+<br clear="all">
+
+### No fone
+
+[![Spotify · últimas faixas ouvidas](https://spotify-recently-played-readme.vercel.app/api?user=31kfwghe247f6yf5jqpewdcekn3a&count=1)](https://open.spotify.com/user/31kfwghe247f6yf5jqpewdcekn3a)
+
+### Stack
+
+<img width="326" src="https://raw.githubusercontent.com/yBreno/yBreno/languages-output/languages.svg" alt="Best Stack fr · gráfico de linguagens dos repositórios">
+
+#### Back-end
+
+<p>
+  <img height="23" alt="C#" src="https://img.shields.io/badge/C%23-4B3370?style=flat">
+  <img height="23" alt=".NET" src="https://img.shields.io/badge/.NET-4B3370?style=flat&amp;logo=dotnet&amp;logoColor=E9DCFF">
+  <img height="23" alt="ASP.NET Core" src="https://img.shields.io/badge/ASP.NET%20Core-2E263B?style=flat&amp;logo=dotnet&amp;logoColor=E9DCFF">
+  <img height="23" alt="EF Core" src="https://img.shields.io/badge/EF%20Core-2E263B?style=flat">
+  <img height="23" alt="Python" src="https://img.shields.io/badge/Python-2E263B?style=flat&amp;logo=python&amp;logoColor=E9DCFF">
+  <img height="23" alt="Flask" src="https://img.shields.io/badge/Flask-2E263B?style=flat&amp;logo=flask&amp;logoColor=E9DCFF">
+  <img height="23" alt="Node.js" src="https://img.shields.io/badge/Node.js-2E263B?style=flat&amp;logo=nodedotjs&amp;logoColor=E9DCFF">
+  <img height="23" alt="Express" src="https://img.shields.io/badge/Express-2E263B?style=flat&amp;logo=express&amp;logoColor=E9DCFF">
 </p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&duration=7000&pause=3000center=true&vCenter=true&width=300&lines=Banco+de+Dados+%26+Cloud" />
-</h3>
-<p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="40" alt="SQL Server" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40" alt="SQLite" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="FireBase" style="margin-right: 6px;" />
+#### Front-end
+
+<p>
+  <img height="23" alt="React" src="https://img.shields.io/badge/React-4B3370?style=flat&amp;logo=react&amp;logoColor=E9DCFF">
+  <img height="23" alt="TypeScript" src="https://img.shields.io/badge/TypeScript-4B3370?style=flat&amp;logo=typescript&amp;logoColor=E9DCFF">
+  <img height="23" alt="Vite" src="https://img.shields.io/badge/Vite-2E263B?style=flat&amp;logo=vite&amp;logoColor=E9DCFF">
+  <img height="23" alt="JavaScript" src="https://img.shields.io/badge/JavaScript-2E263B?style=flat&amp;logo=javascript&amp;logoColor=E9DCFF">
+  <img height="23" alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-2E263B?style=flat&amp;logo=tailwindcss&amp;logoColor=E9DCFF">
+  <img height="23" alt="Leaflet" src="https://img.shields.io/badge/Leaflet-2E263B?style=flat&amp;logo=leaflet&amp;logoColor=E9DCFF">
+  <img height="23" alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-2E263B?style=flat&amp;logo=bootstrap&amp;logoColor=E9DCFF">
+  <img height="23" alt="HTML" src="https://img.shields.io/badge/HTML-2E263B?style=flat&amp;logo=html5&amp;logoColor=E9DCFF">
+  <img height="23" alt="CSS" src="https://img.shields.io/badge/CSS-2E263B?style=flat&amp;logo=css&amp;logoColor=E9DCFF">
 </p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&duration=7000&pause=3000center=true&vCenter=true&width=219&lines=Game+Development" />
-</h3>
-<p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="40" alt="Godot" style="margin-right: 6px;" />
+#### Dados
+
+<p>
+  <img height="23" alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-4B3370?style=flat">
+  <img height="23" alt="SQLite" src="https://img.shields.io/badge/SQLite-2E263B?style=flat&amp;logo=sqlite&amp;logoColor=E9DCFF">
+  <img height="23" alt="MongoDB" src="https://img.shields.io/badge/MongoDB-2E263B?style=flat&amp;logo=mongodb&amp;logoColor=E9DCFF">
+  <img height="23" alt="Firebase Firestore" src="https://img.shields.io/badge/Firebase%20Firestore-2E263B?style=flat&amp;logo=firebase&amp;logoColor=E9DCFF">
 </p>
 
-<h3 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=8A2BE2&size=25&duration=7000&pause=3000center=true&vCenter=true&width=193&lines=Design+%26+UI%2FUX" />
-</h3>
-<p align="center" style="margin-top: 0; margin-bottom: 12px;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma" style="margin-right: 6px;" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" height="40" alt="Canva" style="margin-right: 6px;" />
+#### Cloud e entrega
+
+<p>
+  <img height="23" alt="Azure" src="https://img.shields.io/badge/Azure-4B3370?style=flat">
+  <img height="23" alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2E263B?style=flat&amp;logo=githubactions&amp;logoColor=E9DCFF">
+  <img height="23" alt="GitHub Pages" src="https://img.shields.io/badge/GitHub%20Pages-2E263B?style=flat&amp;logo=githubpages&amp;logoColor=E9DCFF">
 </p>
-</div>
 
- <br/>
- 
- 
-<img src="banner-comm.png" />
+#### Jogos e design
 
+<p>
+  <img height="23" alt="Godot" src="https://img.shields.io/badge/Godot-2E263B?style=flat&amp;logo=godotengine&amp;logoColor=E9DCFF">
+  <img height="23" alt="Figma" src="https://img.shields.io/badge/Figma-2E263B?style=flat&amp;logo=figma&amp;logoColor=E9DCFF">
+  <img height="23" alt="Canva" src="https://img.shields.io/badge/Canva-2E263B?style=flat">
+</p>
 
+<details>
+  <summary>Atividade</summary>
 
-###
+  ![Animação das contribuições do GitHub](https://raw.githubusercontent.com/yBreno/yBreno/snake-output/snake.svg)
 
-<br clear="both">
+  ![Visitas ao perfil](https://visitor-badge.laobi.icu/badge?page_id=yBreno.yBreno)
 
-<img src="https://raw.githubusercontent.com/yBreno/yBreno/snake-output/snake.svg" alt="Snake animation" />
-
-###
-
-<div align="center"> 
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=yBreno.yBreno" />
-</div>
-
-###
+</details>
