@@ -1,3 +1,5 @@
+<img src="profile/breno.svg" width="100%" alt="Breno Redusino · Desenvolvedor Full Stack · Ciência da Computação no UNIVEM">
+
 <img align="left" width="144" src="./icon-comm.png" alt="Breno ilustrado, fazendo um sinal de paz">
 
 ### yBreno ☂️
@@ -10,6 +12,8 @@
 </p>
 
 <br clear="all">
+
+<img src="profile/activity.svg" width="100%" alt="Contribuições, commits, repositórios públicos e calendário anual de yBreno">
 
 ### No fone
 
